@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" shape-rendering="crispEdges">
+  <rect width="960" height="600" fill="#111827"/>
+  <rect y="70" width="960" height="500" fill="#164e63"/>
+  <rect y="70" width="960" height="150" fill="#0e7490"/>
+  <rect y="220" width="960" height="210" fill="#155e75"/>
+  <g fill="#e2e8f0" opacity=".18">
+    <rect x="82" y="70" width="54" height="390"/><rect x="366" y="70" width="31" height="420"/><rect x="729" y="70" width="66" height="370"/>
+  </g>
+  <g fill="#bae6fd" opacity=".7">
+    <rect x="104" y="150" width="6" height="6"/><rect x="155" y="326" width="4" height="4"/><rect x="267" y="118" width="8" height="8"/>
+    <rect x="438" y="389" width="5" height="5"/><rect x="569" y="174" width="4" height="4"/><rect x="689" y="287" width="7" height="7"/>
+    <rect x="843" y="131" width="5" height="5"/><rect x="893" y="422" width="8" height="8"/>
+  </g>
+  <rect y="570" width="960" height="30" fill="#111827"/><rect y="570" width="960" height="5" fill="#67e8f9"/>
+  <g fill="#67e8f9"><rect x="36" y="528" width="8" height="42"/><rect x="29" y="528" width="22" height="7"/><rect x="177" y="542" width="8" height="28"/><rect x="170" y="542" width="22" height="7"/><rect x="652" y="519" width="8" height="51"/><rect x="645" y="519" width="22" height="7"/></g>
+  <g fill="#fb7185"><rect x="315" y="536" width="8" height="34"/><rect x="308" y="536" width="22" height="7"/><rect x="836" y="530" width="8" height="40"/><rect x="829" y="530" width="22" height="7"/></g>
+  <rect width="960" height="70" fill="#0b1220"/>
+  <g font-family="monospace" font-weight="700" fill="#e2e8f0">
+    <text x="22" y="29" font-size="21" fill="#67e8f9">OMAFISH</text><text x="22" y="53" font-size="12">STAGE 3/6</text>
+    <text x="480" y="29" font-size="21" text-anchor="middle">SCORE 18420</text><text x="480" y="53" font-size="12" text-anchor="middle" fill="#bae6fd">BARRACUDA BAY</text>
+    <text x="938" y="29" font-size="19" text-anchor="end" fill="#fb7185">♥ ♥ ♡</text><text x="938" y="53" font-size="12" text-anchor="end" fill="#67e8f9">FRENZY x4</text>
+  </g>
+  <rect x="250" y="58" width="460" height="7" fill="#334155"/><rect x="250" y="58" width="326" height="7" fill="#67e8f9"/>
+  <g transform="translate(475 330) scale(2.2)" fill="#67e8f9">
+    <rect x="-18" y="-10" width="31" height="21"/><rect x="-12" y="-15" width="19" height="31"/><rect x="10" y="-7" width="10" height="15"/><rect x="18" y="-4" width="6" height="9"/><rect x="-27" y="-13" width="10" height="10"/><rect x="-30" y="4" width="13" height="10"/>
+    <rect x="8" y="-7" width="4" height="4" fill="#111827"/><rect x="19" y="1" width="5" height="3" fill="#111827"/>
+  </g>
+  <g transform="translate(716 268) scale(-3.1 3.1)" fill="#fb7185">
+    <rect x="-18" y="-10" width="31" height="21"/><rect x="-12" y="-15" width="19" height="31"/><rect x="10" y="-7" width="10" height="15"/><rect x="18" y="-4" width="6" height="9"/><rect x="-27" y="-13" width="10" height="10"/><rect x="-30" y="4" width="13" height="10"/><rect x="-7" y="-19" width="9" height="7"/><rect x="-5" y="13" width="10" height="7"/>
+    <rect x="8" y="-7" width="4" height="4" fill="#111827"/><rect x="19" y="1" width="5" height="3" fill="#111827"/>
+  </g>
+  <g transform="translate(235 403) scale(1.25)" fill="#e2e8f0">
+    <rect x="-18" y="-10" width="31" height="21"/><rect x="-12" y="-15" width="19" height="31"/><rect x="10" y="-7" width="10" height="15"/><rect x="18" y="-4" width="6" height="9"/><rect x="-27" y="-13" width="10" height="10"/><rect x="-30" y="4" width="13" height="10"/>
+    <rect x="8" y="-7" width="4" height="4" fill="#111827"/>
+  </g>
+  <g transform="translate(850 410) scale(.85)" fill="#e2e8f0"><rect x="-18" y="-10" width="31" height="21"/><rect x="-12" y="-15" width="19" height="31"/><rect x="10" y="-7" width="10" height="15"/><rect x="18" y="-4" width="6" height="9"/><rect x="-27" y="-13" width="10" height="10"/><rect x="-30" y="4" width="13" height="10"/></g>
+  <g transform="translate(347 190)" fill="#fb7185"><rect x="-14" y="-11" width="28" height="15"/><rect x="-10" y="-16" width="20" height="7"/><rect x="-12" y="4" width="5" height="17"/><rect x="-2" y="4" width="5" height="24"/><rect x="8" y="4" width="5" height="17"/></g>
+  <g font-family="monospace" font-weight="700"><text x="480" y="510" font-size="15" text-anchor="middle" fill="#e2e8f0">EAT SMALL • DODGE BIG • GROW WILD</text><text x="14" y="589" font-size="10" fill="#e2e8f0">SOUND ON</text><text x="946" y="589" font-size="10" text-anchor="end" fill="#67e8f9">DASH READY</text></g>
+</svg>

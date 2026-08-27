@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.doctor.omafish",
+  "name": "OMAFISH",
+  "version": "1.0.0",
+  "author": "Doctor",
+  "description": "A theme-aware pixel feeding arcade for the Omarchy desktop.",
+  "kinds": [
+    "bar-widget",
+    "overlay"
+  ],
+  "keepLoaded": true,
+  "entryPoints": {
+    "barWidget": "BarWidget.qml",
+    "overlay": "Omafish.qml"
+  },
+  "barWidget": {
+    "displayName": "OMAFISH",
+    "description": "Open the OMAFISH ocean arcade",
+    "category": "Other",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}

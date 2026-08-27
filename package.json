@@ -1,0 +1,9 @@
+{
+  "name": "omafish",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node test/game-logic.test.cjs",
+    "assets": "node tools/generate-sfx.cjs"
+  }
+}
