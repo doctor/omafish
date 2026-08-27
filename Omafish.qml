@@ -26,6 +26,7 @@ Item {
   readonly property string stateHome: Quickshell.env("XDG_STATE_HOME") || (homeDir + "/.local/state")
   readonly property string stateDir: stateHome + "/omafish"
   readonly property string statePath: stateDir + "/state.json"
+  readonly property string stateReader: decodeURIComponent(Qt.resolvedUrl("tools/read-state.py").toString().replace(/^file:\/\//, ""))
 
   readonly property color ink: Color.foreground
   readonly property color night: Color.background
@@ -174,17 +175,27 @@ Item {
   Process {
     id: ensureStateDir
     command: ["mkdir", "-p", root.stateDir]
-    onExited: preferencesFile.reload()
+    onExited: safeStateReader.running = true
+  }
+
+  Process {
+    id: safeStateReader
+    command: ["python3", root.stateReader, root.statePath]
+    stdout: StdioCollector {
+      onStreamFinished: root.loadPreferences(text)
+    }
+    onExited: function(exitCode) {
+      if (exitCode !== 0) root.loadPreferences("")
+    }
   }
 
   FileView {
     id: preferencesFile
     path: root.statePath
+    preload: false
     watchChanges: false
     atomicWrites: true
     printErrors: false
-    onLoaded: root.loadPreferences(text())
-    onLoadFailed: root.loadPreferences("")
   }
 
   Timer { id: saveTimer; interval: 180; repeat: false; onTriggered: root.savePreferencesNow() }

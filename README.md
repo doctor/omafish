@@ -11,7 +11,8 @@ PopCap Games.
 
 ## Install
 
-Requires Omarchy 4 or newer with Omarchy Shell enabled.
+Requires Omarchy 4 or newer with Omarchy Shell enabled. It uses the Python 3
+runtime included with Omarchy to safely load its small state file.
 
 ```sh
 omarchy plugin add https://github.com/doctor/omafish.git --enable

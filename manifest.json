@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "io.github.doctor.omafish",
   "name": "OMAFISH",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "Doctor",
   "description": "A theme-aware pixel feeding arcade for the Omarchy desktop.",
   "kinds": [
